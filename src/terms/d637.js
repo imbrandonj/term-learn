@@ -216,7 +216,7 @@ const D637 = {
   '[Instructional Strategy]: involves collaborative group activities where students work together to achieve shared goals, enhancing social skills alongside academic achievement by educational standards.':
     'cooperative learning',
   '[Instructional Strategy]: highly teacher directed.': 'direct instruction',
-  '[Instructional Strategy]: mainly student centered.': 'indrect instruction',
+  '[Instructional Strategy]: mainly student centered.': 'indirect instruction',
   '[Instructional Strategy]: students working with students.':
     'cooperative learning',
   '[Instructional Strategy]: interactive instruction.': 'cooperative learning',
@@ -372,6 +372,150 @@ const D637 = {
     'content',
   'This differentiation principle refers to the physical and emotional atmosphere of the classroom.':
     'affect/learning environment',
+  'A teacher builds on shared local experiences.':
+    'culturally responsive teaching',
+  '[True/False]: Promoting a respectful environment is a benefit from differentiation.':
+    'true',
+  '[True/False]: Freeing students from performance pressure is a benefit from differentiation.':
+    'false',
+  '[True/False]: A learning objective must be, in order, of the format: condition, behavior, criteria.':
+    'false',
+  '[Differentiation Accommodations] enrichment activities, acceleration opportunities, differentiated instruction, independent study, and mentoring.':
+    'gifted and talented',
+  '[Differentiation Accommodations] visual aids, simplified language, use of native language for support, additional time for assignments/assessments, bilingual dictionaries, and translation tools.':
+    'ELs',
+  '[Differentiation Accommodations] quiet workspaces, frequent breaks, clear instructions, breaking down tasks, visual cues and reminders, and additional time.':
+    'ADHD',
+  '[Differenatiation Accommodations] assistive technology, alternative formats for materials, graphic organizers, visual aids, extended time, oral presentations, alternative assessments.':
+    'learning disabilities',
+  'A teacher provides a student with a quiet workspace and frequent breaks. This is an accommodation for which differentiation?':
+    'ADHD',
+  'A teacher takes their class on a field trip to address a learning standard. Which strategy is the teacher using?':
+    'experiential learning',
+  'Experiential learning.': 'discovery learning',
+  'A teacher splits students into teams for a game over an educational topic. Which instructional strategy is this?':
+    'cooperative learning',
+  'An experiment on a topic is which learning strategy?': 'indirect learning',
+  '[True/False]: having students solve problems in groups is an active learning strategy.':
+    'true',
+  'Think-pair-share is which learning strategy?': 'cooperative learning',
+  'This cooperative learning strategy encourages students to think about a question or problem on their own, discuss their thoughts with a partner, and then share their findings with the larger group.':
+    'think-pair-share',
+  'This cooperative learning strategy has each student in a group as an "expert" on one part of a larger topic. After learning about their specific part, students re-group into new teams where each member shares their expertise.':
+    'jigsaw',
+  'This cooperative learning strategy has groups of students acting out scenarios related to the content being studied.':
+    'roleplay',
+  'This cooperative learning strategy has students collaborating to generate ideas or answers around a specific question or topic. Promotes free thinking and active participation.':
+    'brainstorming',
+  'This cooperative learning strategy has a student teaching a topic while others give feedback and ask qustions.':
+    'peer teaching',
+  '[Instructional Strategy]: disadvantages - complexity in assessment, varied skill levels, time-consuming, group dependency, and unequal participation.':
+    'cooperative learning',
+  '[Instructional Strategy]: advantages - builds self-esteem, enhances social skills, promotes higher engagement, improves academic performance, and develops critical thinking.':
+    'cooperative learning',
+  '[Instructional Stategy]: introduction -> present new material -> guided practice -> independent practice -> evaluation':
+    'direct instruction',
+  '[True/False]: Both cooperative learning and indirect learning are active learning strategies.':
+    'true',
+  '[Instructional Strategy]: project-based, inquiry-based, problem-based, active learning.':
+    'indirect instruction',
+  'Learning which requires students to engage and participate in their learning process.':
+    'active learning',
+  'Strategies like discussions, problem-solving, case studies, and hands-on activities fall under this category.':
+    'active learning',
+  'Typically traditional lecture settings where teachers deliver information, and students absorb it by listening and taking notes.':
+    'passive learning',
+  'Is passive learning or active learning preferred when introducing new topics and material?':
+    'passive learning',
+  'An approach where the role of the educator shifts from being the primary source of knowledge to a facilitator, empowering students to engage actively and think critically, which fosters deeper learning and engagement.':
+    'student-centered teaching',
+  '[Instructional Strategy] A student-centered approach in which students learn by doing and use higher-order thinking skills, including metacognition.':
+    'indirect instruction',
+  "[Learning Theory] A teacher focuses on students' inner mental activities and how they think when designing lessons.":
+    'cognitivism',
+  '[Learning Theory] Experiential learning that relates concepts to everyday experiences with less focus on passive learning.':
+    'constructivism',
+  '[Learning Theory] Student autonomy and self-actualization.': 'humanism',
+  '[Learning Theory] Passive and external learning.': 'behaviorism',
+  "[True/False]: A benefit of Bloom's taxonomy is that it allows teachers to identify unmet student needs that hinder progress.":
+    'false',
+  "[True/False]: A benefit of Bloom's taxonomy is that it ensures that students have a comprehensive learning experience.":
+    'true',
+  '[Learning Theory] Self-reflection and holistic growth assignments.':
+    'humanism',
+  'Recall -> understanding of the content -> applying content to novel situations.':
+    "Bloom's taxonomy",
+  'A teacher provides and gradually removes scaffolding to help students master a new concept.':
+    'ZPD',
+  '"A thumbs-up and thumbs-down survey" is what type of assessment?':
+    'formative assessment',
+  '"A short quiz halfway through a unit" is what type of assessment?':
+    'formative assessment',
+  'This type of assessment data is effective for varying instruction based on identifying learning styles.':
+    'formative assessment data',
+  'This type of assessment data is effective for examining how well students have met learning objectives.':
+    'summative assessment data',
+  '[True/False]: Planning for differentiated instruction is a benefit from the consideration of assessment data.':
+    'true',
+  'Formative and summative assessments showed several students demonstrating advanced comprehension. The teacher decides to offer more in-depth assignments for these students. Which approach does this demonstrate?':
+    'data-driven instruction',
+  'A teaching approach that adapts to differences in student learning styles.':
+    'differentiation',
+  '[True/False]: Differentiation can be unstructured, traditional, and standardized.':
+    'false',
+  '[True/False]: Differentiation is flexible.': 'true',
+  '[True/False]: Environment differentiation can be accomplished by creating a welcoming, inclusive, and supporting space for all learners.':
+    'true',
+  '[True/False]: Environment differentiation can be accomplished by providing various ways for students to engage with or access lesson material.':
+    'false',
+  '[True/False]: Environment differentiation can be accomplished by allowing students to have a choice in how they showcase their learning.':
+    'false',
+  '[True/False]: Environment differentiation ca be accomplished by allowing students to explore the material in ways that resonate with them.':
+    'false',
+  '[Differentiated Classroom] Create flexible learning spaces with different zones for various activities and preferences.':
+    'learning environment',
+  '[Differentiated Classroom] Establish clear routines while encouraging student autonomy.':
+    'leading and managing',
+  '[Differentiated Classroom] Provide tiered activities with varying levels of difficulty and support.':
+    'instruction',
+  '[Differentiated Classroom] Use various assessment formats, including formative and summative.':
+    'assessment',
+  '[Differentiated Classroom] Offer choice boards aligned with learning goals.':
+    'curriculum',
+  'An system of flexible curriculum, inclusive learning environment, multifaceted assessments, tailored instruction, and clear routines for leading and managing.':
+    'differentiated classroom',
+  '[True/False]: Learning environment is one of the 5 differentiated classroom elements.':
+    'true',
+  '[True/False]: Interactive technology is one of the 5 differentiated classroom elements.':
+    'false',
+  '[True/False]: A teacher should recognize and include community assets in culturally responsive pedagogy by addressing consistent misconceptions.':
+    'false',
+  '[True/False]: A teacher should recognize and include community assets in culturally responsive pedagogy by building on shared local experiences.':
+    'true',
+  '[True/False]: A teacher should recognize and include community assets in culturally responsive pedagogy by incorporating various traditions into the curriculum.':
+    'true',
+  '[Culturally Responsive Pedagogy] Prior knowledge, interests and experiences, family backgrounds.':
+    'personal assets',
+  '[Culturally Responsive Pedagogy] Prior knowledge': 'personal assets',
+  '[Culturally Responsive Pedagogy] Interests & experiences': 'personal assets',
+  '[Culturally Responsive Pedagogy] Family backgrounds': 'personal assets',
+  '[Culturally Responsive Pedagogy] Traditions, language & dialects, worldview, literature & art.':
+    'cultural assets',
+  '[Culturally Responsive Pedagogy] Traditions': 'cultural assets',
+  '[Culturally Responsive Pedagogy] Language and dialects': 'cultural assets',
+  '[Culturally Responsive Pedagogy] Worldview': 'cultural assets',
+  '[Culturally Responsive Pedagogy] Literature and art': 'cultural assets',
+  '[Culturally Responsive Pedagogy] Common backgrounds and experiences and resources':
+    'community assets',
+  '[Culturally Responsive Pedagogy] Common backgrounds and experiences':
+    'community assets',
+  '[Culturally Responsive Pedagogy] Resources': 'community assets',
+  '[Culturally Responsive Pedagogy] Enriched learning through real-world connections.':
+    'community assets',
+  '[Culturally Responsive Pedagogy] Building on shared local experiences':
+    'community assets',
+  '[Culturally Responsive Pedagogy] Incorporating various traditions into the curriculum.':
+    'cultural assets',
 };
 
 export default D637;
