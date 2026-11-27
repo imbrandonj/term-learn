@@ -246,13 +246,35 @@ const D637 = {
     'discovery learning',
   '[Instructional Strategy]: Effective for introducing new information but may lack real-world relevance.':
     'direct instruction',
+  '[Instructional Strategy]: a structured, teacher-led approach to teaching focused on clear instructions and learning expectations.':
+    'direct instruction',
+  '[Instructional Strategy]: a learner-centered approach emphasizing higher levels of learner involvement, such as problem-solving, case studies, and critical thinking.':
+    'indirect instruction',
+  '[Instructional Strategy]: allows learners to progress at their own pace and pursue interests, often requiring self-motivation and discipline.':
+    'indepedent learning',
   '[Instructional Strategy]: Demands a learner-centric approach with emphasis on critical thinking and problem-solving.':
     'indirect instruction',
   '[Instructional Strategy]: Requires planning to ensure all student participation and balances various abilities.':
     'cooperative learning',
+  '[Instructional Strategy]: journaling or learning logs':
+    'independent learning',
+  '[Instructional Strategy]: online courses and assessments; self-paced learning modules.':
+    'independent learning',
+  'Recreating complex real-world processes in a classroom setting, allowing students to interact with the material being covered in a direct and hands-on manner.':
+    'simulations',
+  'A group composed of a variety of ability levels.': 'heterogenous group',
+  'A group composed of one ability level.': 'homogenous group',
   '[Instructional Strategy]: Needs to cater to student autonomy and self-paced learning opportunities.':
     'independent learning',
   '[Instructional Strategy]: Integrates social learning theories and ensures engagement through active roles.':
+    'cooperative learning',
+  '[Instructional Strategy]: Involves students working in small groups to achieve common goals and complete tasks.':
+    'cooperative learning',
+  '[Instructional Strategy]: Engaging students in hands-on experiences and reflections to deepen understanding.':
+    'discovery learning',
+  '[Instructional Stategy]: This method might involve fieldwork, simulations, or internships, where the experience itself serves as the foundation for learning.':
+    'discovery learning',
+  '[Instructional Strategy]: involving students in active engagement through real-world experiences, exploration, and reflection.':
     'discovery learning',
   'This learning strategy emphasizes interdependence and shared responsibility.':
     'cooperative learning',
