@@ -34,9 +34,15 @@ function App() {
             </button>
           </li>
           <li>
-            <button onClick={() => selectTermSet('d637')}>
+            <button onClick={() => selectTermSet('stats')}>
               <img src={dsaIcon} height={'60'} />
-              D637
+              Statistics
+            </button>
+          </li>
+          <li>
+            <button onClick={() => selectTermSet('d638')}>
+              <img src={dsaIcon} height={'60'} />
+              D638
             </button>
           </li>
           {/* <li>

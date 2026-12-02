@@ -9,7 +9,9 @@ import AWSTERMS from './terms/awsTerms';
 import NETTERMS from './terms/netTerms';
 import MATHTERMS from './terms/mathTerms';
 import D637 from './terms/d637';
+import D638 from './terms/d638';
 import MATH_IMAGE_TERMS from './terms/mathImageTerms';
+import STATSTERMS from './terms/statsTerms';
 
 export function loadSet(set) {
   return set === 'dsa'
@@ -33,7 +35,11 @@ export function loadSet(set) {
                         ...MATHTERMS,
                         ...MATH_IMAGE_TERMS,
                       }
-                    : set === 'd637'
-                      ? D637
-                      : null;
+                    : set === 'stats'
+                      ? STATSTERMS
+                      : set === 'd637'
+                        ? D637
+                        : set === 'd638'
+                          ? D638
+                          : null;
 }

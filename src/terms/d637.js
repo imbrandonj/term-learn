@@ -251,7 +251,7 @@ const D637 = {
   '[Instructional Strategy]: a learner-centered approach emphasizing higher levels of learner involvement, such as problem-solving, case studies, and critical thinking.':
     'indirect instruction',
   '[Instructional Strategy]: allows learners to progress at their own pace and pursue interests, often requiring self-motivation and discipline.':
-    'indepedent learning',
+    'independent learning',
   '[Instructional Strategy]: Demands a learner-centric approach with emphasis on critical thinking and problem-solving.':
     'indirect instruction',
   '[Instructional Strategy]: Requires planning to ensure all student participation and balances various abilities.':
@@ -492,7 +492,7 @@ const D637 = {
     'false',
   '[True/False]: Environment differentiation can be accomplished by allowing students to have a choice in how they showcase their learning.':
     'false',
-  '[True/False]: Environment differentiation ca be accomplished by allowing students to explore the material in ways that resonate with them.':
+  '[True/False]: Environment differentiation can be accomplished by allowing students to explore the material in ways that resonate with them.':
     'false',
   '[Differentiated Classroom] Create flexible learning spaces with different zones for various activities and preferences.':
     'learning environment',
